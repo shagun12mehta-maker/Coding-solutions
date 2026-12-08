@@ -58,9 +58,9 @@ Output: [1,5,1]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.1 MB  
-**Submitted:** 2026-12-08T09:33:17.351Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 15.8 MB (beats 41.35%)  
+**Submitted:** 2026-12-08T09:33:22.847Z  
 
 ```cpp
 class Solution {
